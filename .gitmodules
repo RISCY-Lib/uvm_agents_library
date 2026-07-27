@@ -1,0 +1,9 @@
+[submodule "axi_stream_agent"]
+	path = axi_stream_agent
+	url = https://github.com/RISCY-Lib/axi_stream_agent
+[submodule "ahb_agent"]
+	path = ahb_agent
+	url = https://github.com/RISCY-Lib/ahb_agent
+[submodule "apb_agent"]
+	path = apb_agent
+	url = https://github.com/RISCY-Lib/apb_agent
